@@ -1,0 +1,19 @@
+<section id="chat">
+            <h2>Chat with Us</h2>
+            <div id="chat-box">
+                <div id="messages">
+                    <!-- Chat messages will appear here -->
+                </div>
+                <div>
+                  <label for="Email">Email</label>
+                  <input type="text" id="E-mail" placeholder="E-mail" required/>
+  
+                  <label for="Massage">Message</label>
+                  <input type="text" id="Massage" placeholder="Massage" required />
+                  <button type="sendMessage">Send</button>
+                  </div>
+                  
+                <div id="output"></div>
+                  
+            </div>
+        </section>
